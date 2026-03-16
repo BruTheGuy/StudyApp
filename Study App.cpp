@@ -2,7 +2,7 @@
 #include <stdlib.h>
 #include <string>
 #include "list.h"
-
+//ghoshjlhsdgljghsdlhglshdglkh
 using namespace std;
 
 class streak {
